@@ -1,5 +1,5 @@
 ---
-image: quay.io/redhat-user-workloads/submariner-tenant/submariner-bundle-0-24@sha256:7600877802686b8f93907dca14469a79e95ce39266b4afca845418f07b9244b4
+image: registry.redhat.io/rhacm2/submariner-operator-bundle@sha256:7600877802686b8f93907dca14469a79e95ce39266b4afca845418f07b9244b4
 name: submariner.v0.24.3
 package: submariner
 properties:
@@ -161,7 +161,7 @@ properties:
   value:
     data: eyJhcGlWZXJzaW9uIjoidjEiLCJraW5kIjoiU2VydmljZUFjY291bnQiLCJtZXRhZGF0YSI6eyJjcmVhdGlvblRpbWVzdGFtcCI6bnVsbCwibmFtZSI6InN1Ym1hcmluZXItcm91dGVhZ2VudCJ9fQ==
 relatedImages:
-- image: quay.io/redhat-user-workloads/submariner-tenant/submariner-bundle-0-24@sha256:7600877802686b8f93907dca14469a79e95ce39266b4afca845418f07b9244b4
+- image: registry.redhat.io/rhacm2/submariner-operator-bundle@sha256:7600877802686b8f93907dca14469a79e95ce39266b4afca845418f07b9244b4
   name: ""
 - image: registry.redhat.io/rhacm2/lighthouse-agent-rhel9@sha256:fc1df570d48286cc555101a3e700b1adf3db533143615b438d2334f9bc2a1f01
   name: submariner-lighthouse-agent
