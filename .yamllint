@@ -6,8 +6,8 @@ extends: default
 
 # File patterns to ignore (generated content)
 ignore: |
-  catalog-4-*/
-  catalog-template-4-*.yaml
+  catalog-*/
+  catalog-template-*.yaml
   extracted-catalogs/
   .tekton/submariner-fbc-*
 
