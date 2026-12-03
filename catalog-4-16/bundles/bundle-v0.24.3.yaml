@@ -1,5 +1,5 @@
 ---
-image: registry.redhat.io/rhacm2/submariner-operator-bundle@sha256:7600877802686b8f93907dca14469a79e95ce39266b4afca845418f07b9244b4
+image: quay.io/redhat-user-workloads/submariner-tenant/submariner-bundle-0-24@sha256:7600877802686b8f93907dca14469a79e95ce39266b4afca845418f07b9244b4
 name: submariner.v0.24.3
 package: submariner
 properties:
@@ -171,7 +171,7 @@ relatedImages:
     name: submariner-gateway
   - image: registry.redhat.io/rhacm2/submariner-globalnet-rhel9@sha256:eb3b019119e87117fd5b9cb6b1b8107991e127c8ab75684cb3558f796f812297
     name: submariner-globalnet
-  - image: registry.redhat.io/rhacm2/submariner-operator-bundle@sha256:7600877802686b8f93907dca14469a79e95ce39266b4afca845418f07b9244b4
+  - image: quay.io/redhat-user-workloads/submariner-tenant/submariner-bundle-0-24@sha256:7600877802686b8f93907dca14469a79e95ce39266b4afca845418f07b9244b4
     name: ""
   - image: registry.redhat.io/rhacm2/submariner-rhel9-operator@sha256:e5a8b71af403847967f367a22ddc05c7399aec9c3fe871d997e7c7b20f861e14
     name: submariner-operator
