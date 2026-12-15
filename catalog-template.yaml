@@ -216,6 +216,6 @@ entries:
       - name: submariner.v0.25.0
         skipRange: '>=0.18.0 <0.25.0'
   - name: submariner.v0.24.3
-    image: quay.io/redhat-user-workloads/submariner-tenant/submariner-bundle-0-24@sha256:fc955245b17b5a2683d634d60e92af96086be3a8ad82ffdfbdf27cf6040ae4b2
+    image: registry.redhat.io/rhacm2/submariner-operator-bundle@sha256:fc955245b17b5a2683d634d60e92af96086be3a8ad82ffdfbdf27cf6040ae4b2
     schema: olm.bundle
 schema: olm.template.basic
