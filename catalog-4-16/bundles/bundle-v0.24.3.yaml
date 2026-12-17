@@ -161,8 +161,6 @@ properties:
     value:
       data: eyJhcGlWZXJzaW9uIjoidjEiLCJraW5kIjoiU2VydmljZUFjY291bnQiLCJtZXRhZGF0YSI6eyJjcmVhdGlvblRpbWVzdGFtcCI6bnVsbCwibmFtZSI6InN1Ym1hcmluZXItcm91dGVhZ2VudCJ9fQ==
 relatedImages:
-  - image: registry.redhat.io/rhacm2/submariner-operator-bundle@sha256:fc955245b17b5a2683d634d60e92af96086be3a8ad82ffdfbdf27cf6040ae4b2
-    name: ""
   - image: registry.redhat.io/rhacm2/lighthouse-agent-rhel9@sha256:be11e88eadba09bd7b5259961e4ffc0f216d7a61b481cb1b6fffe7dd3be47c45
     name: submariner-lighthouse-agent
   - image: registry.redhat.io/rhacm2/lighthouse-coredns-rhel9@sha256:d2c38c3f26187e0c328a6537fe98d99d58dbab122e927d21756b385e5c104149
@@ -173,6 +171,8 @@ relatedImages:
     name: submariner-gateway
   - image: registry.redhat.io/rhacm2/submariner-globalnet-rhel9@sha256:ba23a4ca5233157bd91a1af4cfd6fb045bc10b4bc8f02d3134d47b48743f417b
     name: submariner-globalnet
+  - image: registry.redhat.io/rhacm2/submariner-operator-bundle@sha256:fc955245b17b5a2683d634d60e92af96086be3a8ad82ffdfbdf27cf6040ae4b2
+    name: ""
   - image: registry.redhat.io/rhacm2/submariner-rhel9-operator@sha256:5f33094683357917f4333b37e1d77e11df106a84a5a8b0019849a6a2b34121e4
     name: submariner-operator
   - image: registry.redhat.io/rhacm2/submariner-route-agent-rhel9@sha256:891e0bb621fe9e7a799dbb5664e44c1b9efec47d2c177dd945cb6219de69a26c
